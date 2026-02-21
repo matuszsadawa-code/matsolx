@@ -1,0 +1,35 @@
+{
+  "name": "@slolana/agents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@ai-sdk/xai": "^1.0.10",
+    "@slolana/core": "workspace:*",
+    "@slolana/data": "workspace:*",
+    "@slolana/db": "workspace:*",
+    "@solana/web3.js": "^1.98.0",
+    "@types/uuid": "^11.0.0",
+    "ai": "^4.0.18",
+    "drizzle-orm": "^0.32.2",
+    "eventemitter3": "^5.0.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
